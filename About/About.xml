@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Celph Infinite Durability</name>
+  <author>Celph</author>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <packageId>celph.infinitedurability</packageId>
+  <description>Prevents apparel from losing durability when worn by player-controlled pawns. Uses an efficient event-driven approach that only activates when damage occurs, providing zero overhead during normal gameplay.</description>
+</ModMetaData>
+
